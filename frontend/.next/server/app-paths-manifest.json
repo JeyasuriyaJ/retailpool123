@@ -1,0 +1,12 @@
+{
+  "/auth/login/page": "app/auth/login/page.js",
+  "/dashboard/retailer/page": "app/dashboard/retailer/page.js",
+  "/dashboard/distributor/batches/page": "app/dashboard/distributor/batches/page.js",
+  "/dashboard/retailer/inventory/page": "app/dashboard/retailer/inventory/page.js",
+  "/dashboard/retailer/forecast/page": "app/dashboard/retailer/forecast/page.js",
+  "/dashboard/distributor/page": "app/dashboard/distributor/page.js",
+  "/dashboard/retailer/orders/page": "app/dashboard/retailer/orders/page.js",
+  "/dashboard/distributor/warehouse/page": "app/dashboard/distributor/warehouse/page.js",
+  "/dashboard/distributor/retailers/page": "app/dashboard/distributor/retailers/page.js",
+  "/dashboard/retailer/history/page": "app/dashboard/retailer/history/page.js"
+}
